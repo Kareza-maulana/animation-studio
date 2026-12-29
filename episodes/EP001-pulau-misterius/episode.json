@@ -1,0 +1,21 @@
+{
+  "id": "EP001-pulau-misterius",
+  "judul": "Aku Terjebak di Pulau Misterius Bersama Psikopat",
+  "gaya": "v1",
+  "status": "pilot",
+  "fps": 30,
+  "lingkup_shot": "pilot",
+  "naskah": "02-naskah/narasi-v2.md",
+  "pilot": {
+    "detik": 22,
+    "video": [
+      "07-pilot/blender.mp4",
+      "07-pilot/threejs.mp4"
+    ],
+    "naskah": "02-naskah/pilot.md",
+    "subtitle": "02-naskah/pilot.srt",
+    "vo": "04-audio/pilot/vo-pilot.wav",
+    "mix": "04-audio/pilot/mix.wav"
+  },
+  "final": {}
+}

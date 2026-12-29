@@ -1,0 +1,16 @@
+# EP001 · Aku Terjebak di Pulau Misterius Bersama Psikopat
+
+**Status** — Naskah lengkap V2 tersedia. Produksi audiovisual baru mencakup pilot 22 detik. Belum ada VO atau master episode penuh.
+
+1. [Arah cerita](01-cerita/arah.md), [plot dan arc](01-cerita/plot.md), [13 beat](01-cerita/beat.csv), [petunjuk](01-cerita/petunjuk.csv), [ritme](01-cerita/ritme.csv)
+2. [Naskah V2 dengan arahan](02-naskah/narasi-v2.md), [versi bersih untuk rekaman](02-naskah/vo-v2.txt), [adaptasi pembuka](02-naskah/pilot.md) dan [subtitle pilot](02-naskah/pilot.srt)
+3. [Aset dan jalur sumber](03-aset/aset.csv), [status desain](03-aset/README.md) dan [master seri](../../series/v1/karakter/)
+4. [VO yang dipakai](04-audio/pilot/vo-pilot.wav), [mix](04-audio/pilot/mix.wav), [catatan audio](04-audio/README.md)
+5. [Shot list pilot](05-penyutradaraan/shot.csv)
+6. [Sumber Blender](06-produksi/blender/) dan [sumber Three.js](06-produksi/threejs/)
+7. [Pilot Blender](07-pilot/blender.mp4) dan [pilot Three.js](07-pilot/threejs.mp4)
+8. [Ruang master episode](08-final/final.md) dan [hasil review](09-review/review.md)
+
+File beat, ritme, analisis dan daftar aset disusun ulang dari naskah dan hasil pilot untuk memandu produksi berikutnya. Angka tensi adalah penilaian editorial. Nomor shot hanya untuk pilot. Aset yang belum pernah dibuat diberi status rencana.
+
+Untuk melanjutkan cerita penuh, tentukan dahulu apakah kontradiksi pekerjaan palsu dalam pembuka V2 tetap dibacakan. Pilot memilih pertanyaan visual melalui jendela. Jika pembuka pilot dipakai, lanjutkan dari informasi pengemudi tentang kapal barang. Jangan mengulang perkenalan dan peristiwa tas.

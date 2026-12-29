@@ -1,0 +1,31 @@
+id,nama,kondisi,sumber,status,shot
+AKU,aku turnaround,Hoodie putih dan kargo hitam,series/v1/karakter/aku/turnaround.png,acuan,S01|S04|S05|S06|S07|S08|S09
+AKU-EXP,aku ekspresi,Hoodie putih dan kargo hitam,series/v1/karakter/aku/ekspresi.png,acuan,S01|S04|S05|S06|S07|S08|S09
+DAMAR,damar turnaround,Jaket navy dan celana cokelat,series/v1/karakter/damar/turnaround.png,acuan,S01|S05|S06|S07|S08|S09
+DAMAR-EXP,damar ekspresi,Jaket navy dan celana cokelat,series/v1/karakter/damar/ekspresi.png,acuan,S01|S05|S06|S07|S08|S09
+BIMA,bima turnaround,Hoodie cokelat dan denim usang,series/v1/karakter/bima/turnaround.png,acuan,
+BIMA-EXP,bima ekspresi,Hoodie cokelat dan denim usang,series/v1/karakter/bima/ekspresi.png,acuan,
+NAKHODA,pengemudi sheet,Topi biru dan kumis,series/v1/karakter/pengemudi/sheet.png,acuan,S01|S04
+KRU1,kru-rompi sheet,Rompi jingga,series/v1/karakter/kru-rompi/sheet.png,acuan,
+KRU2,kru-hijau sheet,Topi biru dan kemeja hijau,series/v1/karakter/kru-hijau/sheet.png,acuan,
+POLISI,penyidik sheet,Seragam gelap,series/v1/karakter/penyidik/sheet.png,acuan,
+PERAHU,Perahu,Bendera merah putih,episodes/EP001-pulau-misterius/06-produksi/blender/Pulau_Misterius.blend,terintegrasi,S01|S04|S05
+LAUT,Laut,Buih dan refleksi,episodes/EP001-pulau-misterius/06-produksi/threejs/shaders.js,terintegrasi,S01
+RESOR,Resor,Eksterior lapuk,episodes/EP001-pulau-misterius/06-produksi/blender/Pulau_Misterius.blend,terintegrasi,S01|S02|S03
+VEGETASI,Tanaman,Sulur dan semak,episodes/EP001-pulau-misterius/06-produksi/threejs/world.js,terintegrasi,S02
+PAPAN,Papan,Bergerak saat ketukan,episodes/EP001-pulau-misterius/06-produksi/blender/Pulau_Misterius.blend,terintegrasi,S03
+DERMAGA,Dermaga,Papan kayu,episodes/EP001-pulau-misterius/06-produksi/blender/Pulau_Misterius.blend,terintegrasi,S06
+TAS,Tas kamera Aku,Gagang dan tali gelap,episodes/EP001-pulau-misterius/06-produksi/blender/Pulau_Misterius.blend,terintegrasi,S06|S07
+BUKU,Buku tamu,Tanggal pulang kosong,,rencana,
+KAIN,Kain oranye,Lobi lalu dermaga timur,,rencana,
+KAMERA-B,Kamera Bima,Kamar enam,,rencana,
+KARGO,Kapal barang,Rute timur,,rencana,
+RUANG,Ruang tahanan,Kursi dan benda korban,,rencana,
+BEKAL,Makanan,Dibagi dua,,rencana,
+TIMUR,Dermaga timur,Terpisah dari titik kedatangan,,rencana,
+LOBI,Lobi,Resepsionis kunci dan peta,,rencana,
+BELAKANG,Bangunan belakang,Cahaya malam,,rencana,
+KAMAR,Kamar enam,Lokasi rekaman,,rencana,
+KAMERA-R,Kamera ruang tahanan,Merekam korban,,rencana,
+ALAT,Properti konflik,Suntikan fiktif dalam adegan,,rencana,
+DARAT,Daratan,Pelaporan kejadian,,rencana,

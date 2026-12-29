@@ -1,0 +1,10 @@
+id,awal,akhir,beat,kamera,aksi,fokus,suara,cahaya,aset
+S01,1,120,B01,Tracking lebar dari belakang,Kapal mendekati pulau,Kapal dan siluet pulau,VO pembuka dan laut,Senja emas,AKU|DAMAR|NAKHODA|PERAHU|LAUT|RESOR
+S02,121,196,B01,Dorong mendekati resor,Bangunan memenuhi bingkai,Jendela lantai atas,VO pekerjaan mulai,Emas berkurang,RESOR|VEGETASI
+S03,197,276,B01,Persempit bidang pandang,Papan bergeser,Celah jendela,VO berakhir lalu dua ketukan,Dingin dan kontras,RESOR|PAPAN
+S04,277,372,B01,Dekat pada wajah,Aku tersentak lalu mencari sumber,Mata dan alis,Hening narasi lalu Di kapal,Pantulan hangat,AKU|PERAHU|NAKHODA
+S05,373,459,B02,Dua tokoh,Damar menyapa,Respons Aku,VO perkenalan,Hangat,AKU|DAMAR|PERAHU
+S06,460,505,B02,Lebar setinggi tubuh,Keduanya melangkah,Perpindahan berat,Langkah dan VO,Senja,AKU|DAMAR|DERMAGA|TAS
+S07,506,554,B02,Insert rendah,Tas terlepas dan ditangkap,Gagang dan tangan,Bunyi tas dan VO,Tepi cahaya,AKU|DAMAR|TAS
+S08,555,629,B02,Close-up Damar,Damar meyakinkan Aku,Tatapan dan senyum,Tenang aku pegang,Rim hangat,DAMAR|AKU
+S09,630,660,B02,Reverse close-up,Aku merespons,Senyum lega,Ekor dialog dan laut,Langit redup,AKU|DAMAR
