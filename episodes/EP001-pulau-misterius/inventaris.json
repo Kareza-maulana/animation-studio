@@ -42,6 +42,7 @@
   "06-produksi/threejs/Pulau_Misterius.blend": "577c940154b30cc4110d037dc833607369cfdf821e6437e4b58c6a1f0b025fdc",
   "06-produksi/threejs/Putar.html": "5c35e34ad254f0c478ce52f8098525f56ad51bf9ab770bb13bf1d17248ceee80",
   "06-produksi/threejs/anim.bin": "d06562ac22a91cb3466607f469bf141196185d551c1724855a75f5fcfd0050e6",
+  "06-produksi/threejs/anim.bin.gz": "d908cd743a61a641e2ea74ccda820e97ab4cda984c52d2429ede5c30f37ba1b9",
   "06-produksi/threejs/batch.sh": "59c6ac9502b0814951c412083448fc252905bff45bc4c44748af5106f9f49ad2",
   "06-produksi/threejs/bundle.py": "84ef34215cb090056623c88ebbf39c5ba407a963604d0dee22d6b87de9d77911",
   "06-produksi/threejs/encode.sh": "0e5ccafedd979acc1a89da1928f01a902d10def6a6268a3eb76bd2f48a392c58",
@@ -60,10 +61,16 @@
   "06-produksi/threejs/shaders.js": "b20d14aebea72a2796ae579f216cda0bb0cff628e47b2f69bf9566ff6bec8887",
   "06-produksi/threejs/world.js": "6867fee40e88eafa3d602f7c44542e7781bf961e801d1b2132a9b4814d2aee24",
   "07-pilot/blender.mp4": "56373fce6d85b20d12742adc25f8087470dfdcc0b88ea33d62a80656609fceec",
+  "07-pilot/blender.mp4.001": "ef339a6ed6f39d8f0ab033b25d77e68587eaa262497d54752b15f8b98cb1c65e",
+  "07-pilot/blender.mp4.002": "0840521e94bbc0a8c0c19033b970769c167088e93ed8e11f09e869badb180034",
   "07-pilot/threejs.mp4": "f913b4695bf848c6059ce641d21a31e9df9f27893c311840df3164682ccd3f12",
+  "07-pilot/threejs.mp4.001": "e0690c16571370f7e23be9457de59a0679cddf6d2f005241e70048b0a4da0d8f",
+  "07-pilot/threejs.mp4.002": "2ed8bdc451e4d2a229dd66893232a5743eaf478564bd3d6cb25eceee18741f60",
+  "07-pilot/threejs.mp4.003": "e98441834d1fe3a707ef186e12f76820450a2c969e9685a28508fc4b393a9c1d",
   "08-final/final.md": "555d5a3d406c42b4e8b23c4f2296da85dab067b1675fe84f3e8ecc0996ce5a28",
   "09-review/review.md": "bc49970d1f5d1ef8e87bfddc25c9d8ec10528141059b2e8916ee3f7695c216c3",
-  "README.md": "589da5c3a4760e77c3e863c6f41400bfe04751a049b3cf25a1531b2d60517208",
+  "README.md": "5784fe05e24a031eb7d11703f78a38772334e620339dc9a3c08b8980f60e6b1f",
   "acuan.json": "5e6c9d4dc4e3ed417a3f17474f9efb02e668959276096dbfa3d836ca7ec1b09d",
-  "episode.json": "d72c127198e302b64658e85d15a90850a82bc8a82cefd533733b9b9711eb9a88"
+  "episode.json": "d72c127198e302b64658e85d15a90850a82bc8a82cefd533733b9b9711eb9a88",
+  "media.json": "bbc5cd92163594f6b098831afadf9619c3113559da754a325640550a7f484ccd"
 }

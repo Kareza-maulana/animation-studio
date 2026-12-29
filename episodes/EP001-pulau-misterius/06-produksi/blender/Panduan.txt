@@ -1,0 +1,26 @@
+AKU TERJEBAK DI PULAU MISTERIUS BERSAMA PSIKOPAT
+Pilot pembuka • 22 detik • 30 fps • 1280 × 720 • Blender 4.3.2
+
+Buka Pulau_Misterius.blend di Blender, tekan Numpad 0 jika kamera belum aktif, lalu Space untuk memutar. Pilih Material Preview atau Rendered untuk melihat material. Suara sudah dikemas di file dan juga tersedia dalam Pilot_Mix.wav. Pilot.srt berisi teks yang ditambahkan saat ekspor MP4. 
+
+Timeline
+001–120   Kapal menuju pulau
+121–197   Tampak depan resor
+198–276   Papan jendela bergerak
+277–372   Reaksi Aku
+373–459   Berkenalan dengan Damar
+460–505   Berjalan di dermaga
+506–554   Tangkap tas
+555–629   Dialog Damar
+630–660   Reaksi lega
+
+Animasi memakai hierarki objek di koleksi Cast. Root Aku, Damar, dan Pak Nakhoda berada di bawah perahu. Atur pose memakai transform pada Spine, Head, Shoulder, Elbow, Hip. Ekspresi memakai objek mata, alis, dan bentuk mulut bergantian. Gerak tas sudah di-keyframe. Jika posisi tangan diganti, periksa ulang kontak tas di frame 506–554. Waktu pemindahan posisi dari kapal ke dermaga sengaja ditempatkan di batas dua shot.
+
+Tampilan
+Film dibuat dari mesh, keyframe, serta kamera Blender. File memakai Cycles untuk render bawaan. Versi MP4 memakai renderer CPU khusus yang membaca frame dari Blender, dengan efek permukaan air, bayangan, warna atmosfer, dan fokus lensa. Hasil render bawaan Blender berbeda, terutama laut, langit, pencahayaan dan ketajaman latar. Subtitle tidak muncul pada render bawaan.
+
+Render ulang versi MP4 melalui Linux (opsional)
+Sediakan Blender 4.3.2, g++ dengan OpenMP, FFmpeg dengan libass dan libx264, font Open Sans ExtraBold, dan ruang sekitar 2 GB untuk frame. Jalankan bash render.sh dari folder ini. Perintah menghasilkan PPM dalam folder frames dan video Pilot_Pulau_Misterius.mp4. Salin dulu hasil lama jika perlu. Skrip dirancang untuk scene ini, dengan mesh statis bertransformasi, satu warna per mesh, dan laut prosedural.
+
+Audio
+Narasi sintetis dan ambience dari Sound. Kalimat diambil dan dipadatkan dari naskah V2. Efek ketukan kayu dan gerak tas dibuat secara prosedural. Gerak mulut memakai pose utama untuk pratinjau dialog. 

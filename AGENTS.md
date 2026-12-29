@@ -26,3 +26,5 @@ Pilih satu atau beberapa SKILL.md di .agents/skills sesuai pekerjaan. Agen yang 
 - Gunakan ID stabil untuk tokoh, properti, beat dan shot. Jalur aset di CSV relatif ke akar proyek. Jalur keluaran di episode.json relatif ke folder episode.
 - Jika bahan privat tidak ada pada salinan kerja, laporkan yang belum tersedia dan lanjutkan tahap yang independen. Jangan menebak gambar, suara, izin atau persetujuan.
 - Master seri baru membutuhkan keputusan eksplisit. Gaya lama dikunci per versi. Jangan mengganti isi rujukan lama hanya untuk meloloskan pemeriksaan.
+
+Pada salinan GitHub, jalankan python tools/studio.py cek EP001-pulau-misterius sebelum membuka media EP001. Hasil utuh lokal diabaikan Git karena sumber identik berada di pecahan terverifikasi. Gunakan nama versi baru untuk revisi, jangan menimpa media hasil pemulihan.

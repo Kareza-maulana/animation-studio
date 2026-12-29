@@ -8,7 +8,7 @@
 4. [VO yang dipakai](04-audio/pilot/vo-pilot.wav), [mix](04-audio/pilot/mix.wav), [catatan audio](04-audio/README.md)
 5. [Shot list pilot](05-penyutradaraan/shot.csv)
 6. [Sumber Blender](06-produksi/blender/) dan [sumber Three.js](06-produksi/threejs/)
-7. [Pilot Blender](07-pilot/blender.mp4) dan [pilot Three.js](07-pilot/threejs.mp4)
+7. [Paket pilot Blender dan Three.js](07-pilot/) dan [peta pemulihan](media.json). Dari akar repo, jalankan python tools/studio.py cek EP001-pulau-misterius untuk memulihkan blender.mp4, threejs.mp4 dan anim.bin sesuai berkas asli.
 8. [Ruang master episode](08-final/final.md) dan [hasil review](09-review/review.md)
 
 File beat, ritme, analisis dan daftar aset disusun ulang dari naskah dan hasil pilot untuk memandu produksi berikutnya. Angka tensi adalah penilaian editorial. Nomor shot hanya untuk pilot. Aset yang belum pernah dibuat diberi status rencana.

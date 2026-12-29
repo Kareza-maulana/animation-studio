@@ -1,0 +1,3 @@
+#!/bin/bash
+set -eu
+ffmpeg -hide_banner -loglevel error -y -framerate 30 -start_number 1 -i out/%04d.ppm -i Pilot_Mix.wav -map 0:v:0 -map 1:a:0 -t 22 -filter_threads 4 -vf "gblur=sigma=0.46,scale=1280:720:flags=lanczos:out_color_matrix=bt709,subtitles=Pilot.srt:force_style='FontName=Open Sans ExtraBold,FontSize=16,Outline=1.45,Shadow=0.6,MarginV=18,Alignment=2,Bold=1',fade=in:st=0:d=0.2,fade=out:st=21.69:d=0.31,format=yuv420p" -c:v libx264 -threads 6 -preset fast -crf 15 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -movflags +faststart -metadata title="Aku Terjebak di Pulau Misterius Bersama Psikopat | Pilot Three.js" Pilot_ThreeJS_Pulau_Misterius.mp4

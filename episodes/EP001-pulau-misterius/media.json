@@ -1,0 +1,23 @@
+{
+  "07-pilot/blender.mp4": {
+    "sha256": "56373fce6d85b20d12742adc25f8087470dfdcc0b88ea33d62a80656609fceec",
+    "parts": [
+      "07-pilot/blender.mp4.001",
+      "07-pilot/blender.mp4.002"
+    ]
+  },
+  "07-pilot/threejs.mp4": {
+    "sha256": "f913b4695bf848c6059ce641d21a31e9df9f27893c311840df3164682ccd3f12",
+    "parts": [
+      "07-pilot/threejs.mp4.001",
+      "07-pilot/threejs.mp4.002",
+      "07-pilot/threejs.mp4.003"
+    ]
+  },
+  "06-produksi/threejs/anim.bin": {
+    "sha256": "d06562ac22a91cb3466607f469bf141196185d551c1724855a75f5fcfd0050e6",
+    "parts": [
+      "06-produksi/threejs/anim.bin.gz"
+    ]
+  }
+}

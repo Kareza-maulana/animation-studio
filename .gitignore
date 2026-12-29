@@ -12,3 +12,8 @@
 **/mix-verifikasi.wav
 .DS_Store
 Thumbs.db
+
+# Salinan utuh yang direkonstruksi dari paket transfer EP001
+/episodes/EP001-pulau-misterius/07-pilot/blender.mp4
+/episodes/EP001-pulau-misterius/07-pilot/threejs.mp4
+/episodes/EP001-pulau-misterius/06-produksi/threejs/anim.bin

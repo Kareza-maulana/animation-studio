@@ -6,6 +6,16 @@ Panduan kerja agen untuk serial animasi cerita berbahasa Indonesia. Mulai dari j
 
 ![Master tokoh Aku, tampak depan, tiga perempat, samping dan belakang](series/v1/karakter/aku/turnaround.png)
 
+## Setelah mengunduh dari GitHub
+
+Buka folder yang berisi README ini. Jalankan sekali dengan Python 3.10 atau lebih baru.
+
+```sh
+python tools/studio.py cek EP001-pulau-misterius
+```
+
+Perintah ini menyatukan pecahan kedua MP4 dan membuka kompresi anim.bin bila berkas utuh belum ada. Setiap hasil diperiksa dengan SHA-256 sebelum ditulis. Tidak ada unduhan tambahan atau encoding ulang. Jika berkas sudah ada, skrip mempertahankannya dan melaporkan perbedaan terhadap inventaris. Pemutar mandiri [Putar.html](episodes/EP001-pulau-misterius/06-produksi/threejs/Putar.html) dapat dibuka langsung secara lokal tanpa langkah tersebut.
+
 ## Gunakan dengan agen
 
 Buka akar repositori sebagai proyek agar agen bisa membaca AGENTS.md dan .agents/skills. Jika klien tidak memuat skill otomatis, sebutkan jalur SKILL.md terkait dalam permintaan. Panduan ini berada di repo dan bisa dibaca agen lain tanpa instalasi global.

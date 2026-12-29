@@ -51,6 +51,8 @@ def present(root,s):
  require(p.is_file() and p.stat().st_size>0,'Berkas hilang '+str(s))
  return p
 def check(e,final=False,skip_index=False):
+ from pulihkan import restore
+ restore(e)
  cfg=read(e/'episode.json')
  require(cfg['id']==e.name and cfg['fps']>0,'Metadata salah')
  for n in FOLDERS:require((e/n).is_dir(),'Folder hilang '+n)
