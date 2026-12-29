@@ -1,0 +1,14 @@
+.env
+.env.*
+*.pem
+*.key
+*.blend[0-9]*
+*.so
+*.ppm
+**/__pycache__/
+**/cache/
+**/out/
+**/frames/
+**/mix-verifikasi.wav
+.DS_Store
+Thumbs.db
