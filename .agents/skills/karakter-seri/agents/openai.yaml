@@ -1,0 +1,4 @@
+interface:
+  display_name: "Karakter dan Ekspresi"
+  short_description: "Jaga identitas visual dan perilaku tiap karakter"
+  default_prompt: "Gunakan $karakter-seri untuk membaca acuan seri, merancang tokoh yang diperlukan dan mengecek konsistensi wajah serta tubuh."

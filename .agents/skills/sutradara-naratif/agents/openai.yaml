@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sutradara Naratif"
+  short_description: "Rancang arah cerita dan urutan kerja episode"
+  default_prompt: "Gunakan $sutradara-naratif untuk membaca brief episode yang kupilih dan merumuskan pengalaman penonton sebelum masuk ke plot."

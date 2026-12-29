@@ -1,0 +1,4 @@
+interface:
+  display_name: "Naskah Narator"
+  short_description: "Tulis narasi Indonesia dengan dialog dan tag emosi"
+  default_prompt: "Gunakan $naskah-narator untuk menulis naskah utuh dari plot yang dipilih dengan dialog pendek dan arahan pembacaan."

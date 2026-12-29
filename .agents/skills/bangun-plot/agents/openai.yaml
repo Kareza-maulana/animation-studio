@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bangun Plot"
+  short_description: "Bangun sebab akibat, konflik dan perkembangan tokoh"
+  default_prompt: "Gunakan $bangun-plot untuk menyusun plot lengkap, menandai lubang logika dan menguji perlawanan protagonis."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arsip dan Kontinuitas"
+  short_description: "Buka episode baru, periksa kesinambungan dan arsip"
+  default_prompt: "Gunakan $arsip-episode untuk mengecek acuan seri, isi episode dan status master tanpa mengubah karya lama."

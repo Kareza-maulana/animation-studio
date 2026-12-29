@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ritme dan Ketegangan"
+  short_description: "Atur rasa penasaran, jeda dan ritme emosional"
+  default_prompt: "Gunakan $ritme-cerita untuk memetakan pertanyaan penonton, perubahan tensi dan titik jeda dari outline ini."
