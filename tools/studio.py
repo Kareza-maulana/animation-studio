@@ -50,11 +50,53 @@ def present(root,s):
  p=pathin(root,s)
  require(p.is_file() and p.stat().st_size>0,'Berkas hilang '+str(s))
  return p
+def thumbnail_dimensions(p):
+ # Baca header PNG/JPEG tanpa dependensi eksternal; ini bukan tes decode penuh.
+ b=p.read_bytes()
+ if b.startswith(b'\x89PNG\r\n\x1a\n') and len(b)>=24 and b[12:16]==b'IHDR':
+  return 'png',int.from_bytes(b[16:20],'big'),int.from_bytes(b[20:24],'big')
+ if b.startswith(b'\xff\xd8'):
+  i=2
+  sof={0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf}
+  while i<len(b) and b[i]==0xff:
+   while i<len(b) and b[i]==0xff:i+=1
+   if i>=len(b):break
+   marker=b[i];i+=1
+   if marker in {0xda,0xd9}:break
+   if marker in {0x01,*range(0xd0,0xd8)}:continue
+   if i+2>len(b):break
+   n=int.from_bytes(b[i:i+2],'big')
+   if n<2 or i+n>len(b):break
+   if marker in sof and n>=7:
+    return 'jpg',int.from_bytes(b[i+5:i+7],'big'),int.from_bytes(b[i+3:i+5],'big')
+   i+=n
+ raise ValueError('Header thumbnail PNG/JPG tidak valid '+str(p))
+def check_thumbnail(e,cfg=None,required=False):
+ if cfg is None:cfg=read(e/'episode.json')
+ t=cfg.get('thumbnail')
+ if t is None:
+  require(not required,'Belum ada metadata thumbnail')
+  return None
+ require(isinstance(t,dict),'Metadata thumbnail bukan objek')
+ require(t.get('status') in ('kandidat','disetujui'),'Status thumbnail salah')
+ require(re.fullmatch(r'v[1-9]\d*',str(t.get('versi',''))),'Versi thumbnail salah')
+ require(isinstance(t.get('caption'),str),'Caption thumbnail harus teks (boleh kosong)')
+ p=present(e,t['file']);brief=present(e,t['brief'])
+ folder=(e/'10-thumbnail').resolve()
+ require(p.is_relative_to(folder) and brief.is_relative_to(folder),'Thumbnail dan brief harus di 10-thumbnail')
+ require(brief.suffix.lower()=='.md','Brief thumbnail harus Markdown')
+ require(p.stat().st_size<=2_000_000,'Ukuran thumbnail melampaui target 2 MB studio')
+ fmt,w,h=thumbnail_dimensions(p)
+ require(p.suffix.lower() in ({'.jpg','.jpeg'} if fmt=='jpg' else {'.png'}),'Ekstensi thumbnail berbeda dari header')
+ require(w>=1280 and h>=720 and w*9==h*16,'Thumbnail harus rasio 16:9, minimal 1280x720')
+ require((w,h)==(t.get('lebar'),t.get('tinggi')),'Dimensi thumbnail berbeda dari metadata')
+ return p
 def check(e,final=False,skip_index=False):
  from pulihkan import restore
  restore(e)
  cfg=read(e/'episode.json')
  require(cfg['id']==e.name and cfg['fps']>0,'Metadata salah')
+ check_thumbnail(e,cfg)
  for n in FOLDERS:require((e/n).is_dir(),'Folder hilang '+n)
  require(read(e/'acuan.json')==index(style(cfg['gaya'])),'Acuan seri berubah. Periksa versi dan gambar sebelum melanjutkan.')
  beats=rows(e/FOLDERS[0]/'beat.csv')
@@ -115,7 +157,7 @@ def clean(src,dest):
  print(len(out.split()),'kata')
 def main():
  p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='action',required=True)
- for cmd in ('baru','cek','inventaris','teks'):
+ for cmd in ('baru','cek','inventaris','teks','cek-thumbnail'):
   q=sub.add_parser(cmd)
   if cmd=='teks':q.add_argument('src',type=Path);q.add_argument('dest',type=Path);continue
   q.add_argument('id')
@@ -125,6 +167,9 @@ def main():
  if a.action=='teks':return clean(a.src,a.dest)
  if a.action=='baru':return check(new(a.id,a.judul,a.gaya))
  e=episode(a.id)
+ if a.action=='cek-thumbnail':
+  path=check_thumbnail(e,required=True);fmt,w,h=thumbnail_dimensions(path)
+  print('OK thumbnail',path.name,fmt,w,'x',h,path.stat().st_size,'byte');return
  if a.action=='cek':return check(e,a.final)
  check(e,skip_index=True)
  files=index(e);save(e/'inventaris.json',files);print('SHA-256',len(files),'berkas')

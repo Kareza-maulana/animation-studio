@@ -1,0 +1,4 @@
+interface:
+  display_name: "Produksi Thumbnail"
+  short_description: "Susun visual hook, genre, komposisi dan thumbnail final"
+  default_prompt: "Gunakan $produksi-thumbnail untuk membaca judul dan naskah aktif, membuat tiga konsep asli memakai master seri, lalu uji keterbacaan dan revisi kandidat pilihan."

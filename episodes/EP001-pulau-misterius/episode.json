@@ -1,6 +1,6 @@
 {
   "id": "EP001-pulau-misterius",
-  "judul": "Aku Terjebak di Pulau Misterius Bersama Psikopat",
+  "judul": "Aku Terjebak di Pulau Terpencil Bersama Psikopat",
   "gaya": "v1",
   "status": "pilot",
   "fps": 30,
@@ -17,5 +17,14 @@
     "vo": "04-audio/pilot/vo-pilot.wav",
     "mix": "04-audio/pilot/mix.wav"
   },
-  "final": {}
+  "final": {},
+  "thumbnail": {
+    "status": "disetujui",
+    "versi": "v1",
+    "file": "10-thumbnail/thumbnail-final-v1.jpg",
+    "brief": "10-thumbnail/brief-v1.md",
+    "lebar": 1280,
+    "tinggi": 720,
+    "caption": "AKU GAK BISA PULANG"
+  }
 }

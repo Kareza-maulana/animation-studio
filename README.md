@@ -31,6 +31,7 @@ Buka akar repositori sebagai proyek agar agen bisa membaca AGENTS.md dan .agents
 | 7 | [Arahan suara](.agents/skills/arahan-suara/SKILL.md) | Kapan suara lingkungan menggantikan narator? |
 | 8 | [Sutradara visual](.agents/skills/sutradara-visual/SKILL.md) | Apakah fokus kamera membantu membaca aksi? |
 | 9 | [Arsip episode](.agents/skills/arsip-episode/SKILL.md) | Versi mana yang digunakan dan apa yang masih kurang? |
+| 10 | [Produksi thumbnail](.agents/skills/produksi-thumbnail/SKILL.md) | Apakah genre, konflik dan pertanyaan cerita terbaca pada layar kecil? |
 
 ## Contoh permintaan
 
@@ -40,10 +41,13 @@ Buka akar repositori sebagai proyek agar agen bisa membaca AGENTS.md dan .agents
 
 > Gunakan $karakter-seri dan $aset-animasi untuk menyiapkan adegan dermaga timur berdasarkan V2. Bedakan desain yang sudah tersedia dari aset yang masih dibutuhkan. Jangan merender video.
 
+> Gunakan $produksi-thumbnail untuk episode aktif. Baca judul terbaru, naskah dan master seri; buat tiga visual hook berbeda, uji ukuran kecil dan iterasikan kandidat yang dipilih. Simpan kandidat sampai ada persetujuan.
+
 ## Struktur dan versi
 
 - **series/v1** menyimpan pedoman dan lembar acuan lintas episode. ID Aku tetap sama. Kehadiran tamu bergantung pada cerita.
 - **episodes/EP001-pulau-misterius** menyimpan naskah lengkap V2, desain eksplorasi, audio pilot yang dipisah per lapisan, sumber Blender dan Three.js, dua versi pilot 22 detik, serta ruang master. Episode penuh masih dalam pengembangan.
+- **10-thumbnail** merupakan folder opsional per episode untuk brief, kandidat dan final yang disetujui. Lihat [thumbnail final EP001](episodes/EP001-pulau-misterius/10-thumbnail/brief-v1.md). Status thumbnail tidak mengubah status pilot/master episode.
 - **templates** menyediakan format kosong. **tools** memeriksa folder, versi acuan, daftar aset, frame shot dan pemisahan pilot dari final.
 
 ## Menjalankan alat
@@ -53,6 +57,7 @@ Gunakan Python 3.10 atau lebih baru dari akar proyek. Di Windows, gunakan py jik
 ```sh
 python tools/studio.py cek EP001-pulau-misterius
 python -m unittest discover -s tests
+python tools/studio.py cek-thumbnail EP001-pulau-misterius
 python tools/studio.py baru EP002-kamar-kosong "Aku Mendengar Suaraku dari Kamar Kosong" --gaya v1
 ```
 
