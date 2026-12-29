@@ -1,4 +1,4 @@
 interface:
-  display_name: "Karakter dan Ekspresi"
-  short_description: "Jaga identitas visual dan perilaku tiap karakter"
-  default_prompt: "Gunakan $karakter-seri untuk membaca acuan seri, merancang tokoh yang diperlukan dan mengecek konsistensi wajah serta tubuh."
+  display_name: "Character Design — Cinematic Classic Blocky"
+  short_description: "Desain karakter blocky 3D, turnaround dan ekspresi"
+  default_prompt: "Gunakan $karakter-seri untuk merancang karakter dari naskah dengan gaya Cinematic Classic Blocky, sesuai master visual, lalu buat turnaround dan expression sheet yang konsisten."
