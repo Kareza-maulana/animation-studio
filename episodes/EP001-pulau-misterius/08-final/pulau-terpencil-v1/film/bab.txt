@@ -1,0 +1,72 @@
+;FFMETADATA1
+title=Aku Terjebak di Pulau Terpencil Bersama Psikopat
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=64040
+title=Kedatangan
+[CHAPTER]
+TIMEBASE=1/1000
+START=64040
+END=100880
+title=Resor yang terlalu siap
+[CHAPTER]
+TIMEBASE=1/1000
+START=100880
+END=156410
+title=Petunjuk pertama
+[CHAPTER]
+TIMEBASE=1/1000
+START=156410
+END=216110
+title=Bima di bangunan belakang
+[CHAPTER]
+TIMEBASE=1/1000
+START=216110
+END=278060
+title=Janji jemput yang kosong
+[CHAPTER]
+TIMEBASE=1/1000
+START=278060
+END=325400
+title=Bukti di kamera kamar 6
+[CHAPTER]
+TIMEBASE=1/1000
+START=325400
+END=401020
+title=Rencana dan jebakan
+[CHAPTER]
+TIMEBASE=1/1000
+START=401020
+END=463960
+title=Ruangan tahanan
+[CHAPTER]
+TIMEBASE=1/1000
+START=463960
+END=530360
+title=Ujian pilihan Damar
+[CHAPTER]
+TIMEBASE=1/1000
+START=530360
+END=599050
+title=Kesempatan terakhir
+[CHAPTER]
+TIMEBASE=1/1000
+START=599050
+END=665620
+title=Perlawanan dan pelarian
+[CHAPTER]
+TIMEBASE=1/1000
+START=665620
+END=707900
+title=Pilihan untuk kembali
+[CHAPTER]
+TIMEBASE=1/1000
+START=707900
+END=744890
+title=Kapal melihat mereka
+[CHAPTER]
+TIMEBASE=1/1000
+START=744890
+END=805810
+title=Pulang bersama

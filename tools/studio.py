@@ -17,8 +17,25 @@ def sha(p):
  with p.open('rb') as f:
   for k in iter(lambda:f.read(1048576),b''):h.update(k)
  return h.hexdigest()
+def inventory_sha(p):
+ # ZIP dan checkout tanpa LFS mungkin hanya memuat penunjuk. Inventaris
+ # merekam OID media yang diharapkan. Pemeriksaan final membutuhkan MP4.
+ if p.suffix in ('.mp4','.flac','.wav','.m4a') and p.stat().st_size<256:
+  pointer=re.fullmatch(rb'version https://git-lfs.github.com/spec/v1\noid sha256:([0-9a-f]{64})\nsize [1-9][0-9]*\n',p.read_bytes())
+  if pointer:
+   print('Git LFS belum dimaterialisasi. Hanya OID diperiksa untuk',p.name)
+   return pointer[1].decode('ascii')
+ return sha(p)
 def index(folder):
- return {p.relative_to(folder).as_posix():sha(p) for p in sorted(folder.rglob('*')) if p.is_file() and p.name not in ['inventaris.json','.gitkeep','mix-verifikasi.wav','.DS_Store'] and not set(p.relative_to(folder).parts)&{'__pycache__','cache','out','frames'} and p.suffix not in ['.so','.pyc','.ppm','.blend1']}
+ def ignore(p):
+  return p.name in {'__pycache__','cache','out','frames','node_modules'} or (p.parent.name=='film' and p.name.startswith('render-'))
+ def entries(d):
+  for p in sorted(d.iterdir()):
+   if p.is_dir():
+    if not p.is_symlink() and not ignore(p):yield from entries(p)
+   elif p.is_file() and p.name not in {'inventaris.json','.gitkeep','mix-verifikasi.wav','.DS_Store'} and p.suffix not in {'.so','.pyc','.ppm','.blend1'}:
+    yield p
+ return {p.relative_to(folder).as_posix():inventory_sha(p) for p in sorted(entries(folder))}
 def style(v):
  require(re.fullmatch(r'v[1-9]\d*',v),'Versi harus v1, v2, dst.')
  s=pathin(R/'series',v)
@@ -127,6 +144,17 @@ def check(e,final=False,skip_index=False):
   with wave.open(str(e/pilot['mix'])) as w:duration=w.getnframes()/w.getframerate()
   require(abs(duration-pilot['detik'])<=1/cfg['fps'],'Durasi mix berbeda')
   if cfg.get('lingkup_shot','pilot')=='pilot':require(end==round(cfg['fps']*duration),'Frame pilot tidak cocok')
+ f=cfg['final']
+ if f.get('proyek') and f.get('adegan'):
+  for k in ['proyek','pemutar','vo','mix','efek','storyboard','adegan','sinopsis','review']:present(e,f[k])
+  if 'video' in f:present(e,f['video'])
+  cursor=0
+  for i,row in enumerate(rows(e/f['adegan']),1):
+   stop=int(row['stop_eksklusif'])
+   require(int(row['adegan'])==i and int(row['mulai_0'])==cursor<stop and int(row['jumlah'])==stop-cursor and int(row['awal_1'])==cursor+1 and int(row['akhir_1'])==stop,'Rentang adegan salah '+str(i))
+   cursor=stop
+  require(cursor==f['frame'] and abs(cursor/f['fps']-f['detik'])<1/f['fps'],'Durasi film berbeda')
+  print('Film lengkap',cursor,'frame pada',f['fps'],'fps. Data shot di bawah memakai lingkup',cfg.get('lingkup_shot','pilot'))
  if final or cfg['final'].get('disetujui') or cfg['status']=='final':
   f=cfg['final']
   require(f.get('disetujui') is True,'Master belum disetujui')

@@ -1,5 +1,9 @@
 # Penyerahan master episode
 
+[Lihat film lengkap v1, proyek dan sinopsis](pulau-terpencil-v1/README.md). Hasil render sudah tersedia. Persetujuan publikasi dan SRT penuh belum dicatat.
+
+## Panduan versi berikutnya
+
 Taruh hasil episode lengkap di 08-final setelah ditinjau. Simpan uji di 07-pilot. Isi objek final pada episode.json hanya dengan jalur berkas nyata. Contoh susunan berikut perlu disesuaikan.
 
 ```json

@@ -6,6 +6,10 @@ Panduan kerja agen untuk serial animasi cerita berbahasa Indonesia. Mulai dari j
 
 ![Master tokoh Aku, tampak depan, tiga perempat, samping dan belakang](series/v1/karakter/aku/turnaround.png)
 
+## Film lengkap
+
+[Pulau Terpencil · 1080p](episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/README.md) memuat film, sinopsis, storyboard, pemutar Three.js, audio dan hasil pemeriksaan. MP4 akan ditautkan setelah transfer terverifikasi. Pasang Git LFS sebelum clone untuk mengambil audio pemutar. Jalankan `git lfs pull` bila hanya menerima penunjuk.
+
 > Gunakan $produksi-film-threejs untuk menyutradarai episode dari brief dan VO sampai render. Ikuti aset seri, buat storyboard, animasikan rig dan properti, susun efek suara dan periksa MP4 final.
 
 ## Setelah mengunduh dari GitHub
@@ -46,7 +50,7 @@ Buka akar repositori sebagai proyek agar agen bisa membaca AGENTS.md dan .agents
 ## Struktur dan versi
 
 - **series/v1** menyimpan pedoman dan lembar acuan lintas episode. ID Aku tetap sama. Kehadiran tamu bergantung pada cerita.
-- **episodes/EP001-pulau-misterius** menyimpan naskah lengkap V2, desain eksplorasi, audio pilot yang dipisah per lapisan, sumber Blender dan Three.js, dua versi pilot 22 detik, serta ruang untuk master lengkap.
+- **episodes/EP001-pulau-misterius** menyimpan naskah lengkap V2, desain eksplorasi, audio pilot yang dipisah per lapisan, sumber Blender dan Three.js, dua versi pilot 22 detik, serta film lengkap 24 fps di 08-final.
 - **10-thumbnail** merupakan folder opsional per episode untuk brief, kandidat dan final yang disetujui. Lihat [thumbnail final EP001](episodes/EP001-pulau-misterius/10-thumbnail/brief-v1.md). Status thumbnail tidak mengubah status pilot/master episode.
 - **templates** menyediakan format kosong. **tools** memeriksa folder, versi acuan, daftar aset, frame shot dan pemisahan pilot dari final.
 

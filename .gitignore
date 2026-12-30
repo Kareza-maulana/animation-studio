@@ -17,3 +17,7 @@ Thumbs.db
 /episodes/EP001-pulau-misterius/07-pilot/blender.mp4
 /episodes/EP001-pulau-misterius/07-pilot/threejs.mp4
 /episodes/EP001-pulau-misterius/06-produksi/threejs/anim.bin
+
+# Hasil pembangunan lokal Three.js
+**/node_modules/
+**/film/render-*/

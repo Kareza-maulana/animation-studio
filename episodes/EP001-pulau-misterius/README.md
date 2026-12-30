@@ -1,6 +1,8 @@
 # EP001 · Aku Terjebak di Pulau Terpencil Bersama Psikopat
 
-**Status** — Naskah lengkap V2 tersedia. Produksi audiovisual baru mencakup pilot 22 detik. Belum ada VO atau master episode penuh. Thumbnail publikasi sudah disetujui. Judul narasi V2 tetap historis.
+[Film lengkap · 1080p](08-final/pulau-terpencil-v1/README.md) · [Sinopsis](08-final/pulau-terpencil-v1/Sinopsis.md) · [Pemutar Three.js](08-final/pulau-terpencil-v1/Putar.html)
+
+Film 24 fps sudah dirender dan diperiksa secara teknis. Pilot 22 detik, naskah V2 dan thumbnail yang disetujui tetap disimpan terpisah.
 
 1. [Arah cerita](01-cerita/arah.md), [plot dan arc](01-cerita/plot.md), [13 beat](01-cerita/beat.csv), [petunjuk](01-cerita/petunjuk.csv), [ritme](01-cerita/ritme.csv)
 2. [Naskah V2 dengan arahan](02-naskah/narasi-v2.md), [versi bersih untuk rekaman](02-naskah/vo-v2.txt), [adaptasi pembuka](02-naskah/pilot.md) dan [subtitle pilot](02-naskah/pilot.srt)
@@ -13,5 +15,3 @@
 9. [Thumbnail final 1280×720](10-thumbnail/thumbnail-final-v1.jpg) · [Brief dan keputusan kreatif](10-thumbnail/brief-v1.md) (disetujui)
 
 File beat, ritme, analisis dan daftar aset disusun ulang dari naskah dan hasil pilot untuk memandu produksi berikutnya. Angka tensi adalah penilaian editorial. Nomor shot hanya untuk pilot. Aset yang belum pernah dibuat diberi status rencana.
-
-Untuk melanjutkan cerita penuh, tentukan dahulu apakah kontradiksi pekerjaan palsu dalam pembuka V2 tetap dibacakan. Pilot memilih pertanyaan visual melalui jendela. Jika pembuka pilot dipakai, lanjutkan dari informasi pengemudi tentang kapal barang. Jangan mengulang perkenalan dan peristiwa tas.

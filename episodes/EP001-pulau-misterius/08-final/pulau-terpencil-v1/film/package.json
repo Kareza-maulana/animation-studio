@@ -1,0 +1,17 @@
+{
+  "name": "pulau-terpencil",
+  "private": true,
+  "version": "2.3.0",
+  "scripts": {
+    "build": "esbuild main.js --bundle --minify --outfile=pulau.js",
+    "rig": "node produksi.cjs rig",
+    "render": "node produksi.cjs film"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "playwright": "^1.49.1"
+  }
+}

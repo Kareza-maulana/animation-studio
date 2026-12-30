@@ -29,4 +29,6 @@ Pilih satu atau beberapa SKILL.md di .agents/skills sesuai pekerjaan. Agen yang 
 - Persetujuan thumbnail terpisah dari persetujuan master episode. Simpan di 10-thumbnail dengan versi dan status, tanpa mengubah isi naskah atau acuan seri.
 - Master seri baru membutuhkan keputusan eksplisit. Gaya lama dikunci per versi. Jangan mengganti isi rujukan lama hanya untuk meloloskan pemeriksaan.
 
+EP001 menyimpan pilot 30 fps dan film penuh 24 fps secara terpisah. Untuk revisi film penuh, gunakan final.proyek di episode.json dan petunjuk di folder itu. Gunakan Git LFS untuk berkas media di paket film lengkap.
+
 Pada salinan GitHub, jalankan python tools/studio.py cek EP001-pulau-misterius sebelum membuka media EP001. Hasil utuh lokal diabaikan Git karena sumber identik berada di pecahan terverifikasi. Gunakan nama versi baru untuk revisi, jangan menimpa media hasil pemulihan.

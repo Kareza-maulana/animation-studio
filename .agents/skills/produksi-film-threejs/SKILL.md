@@ -12,7 +12,7 @@ Baca AGENTS.md, brief terakhir, episode.json, gaya seri yang dipilih, dan materi
 - Jika mulai dari premis, tentukan sudut pandang, keinginan tokoh, halangan, pilihan dan akibatnya. Susun beat, petunjuk dan pengungkapan. Uji baca dialog per pemeran, bedakan arahan performa dan teks yang diucapkan. Gunakan skill penulisan seri bila perlu.
 - Jika VO sudah tersedia, dengarkan dan ukur rekaman yang dipakai. Tandai waktu kata kunci, jeda, perubahan emosi dan dialog. Perbedaan dari draf lama dicatat. Saat memperbaiki instruksi yang ikut terbaca, simpan sumber asli dan jaga panjang interval bila gambar sudah terkunci.
 - Catat versi, resolusi, fps, durasi, bahasa, sumber dan status izin. Tentukan keluaran untuk tahap ini. Gunakan ukuran yang diminta saat merender. Contoh EP001 memakai 1920 × 1080, 16:9, 24 fps, audio stereo 48 kHz. Ikuti format episode aktif.
-- Untuk contoh kerja, lihat [arsip EP001](../../../episodes/EP001-pulau-misterius/08-final/). Gunakan pola gerak dan metode validasinya. Ganti tokoh, palette, peristiwa, audio dan batas waktu sesuai cerita baru.
+- Untuk contoh kerja, lihat [paket EP001](../../../episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/README.md). Gunakan pola gerak dan metode validasinya. Ganti tokoh, palette, peristiwa, audio dan batas waktu sesuai cerita baru.
 
 ## Alur produksi
 
