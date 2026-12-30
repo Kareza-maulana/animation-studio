@@ -1,0 +1,12 @@
+beat,emosi,tensi_1_5,pertanyaan,jawaban_sementara,jeda_atau_aksi
+B00,"Penasaran, tegang",4,Mengapa tempat aman harus ditinggalkan?,Belum,"20 detik, shock dan potong"
+B01,"Panik, kesepian",5,Bagaimana ia selamat?,Kotak mengapung,Kecelakaan cepat tanpa eksposisi panjang
+B02,"Tekad, lega kecil",2,Bisakah ia tinggal lebih lama?,Rakit dan persediaan terbentuk,Progres visual dan humor ringan
+B03,"Takut, curiga",3,Apa yang ada di bawah laut?,Bayangan dan suara,Hening sebelum reveal
+B04,"Takjub, takut, lega",3,Apakah raksasa membunuhnya?,Maja justru menyangga rakit,Skala reveal lalu jeda
+B05,"Teror, takjub",5,Apakah tempat aman tetap aman?,Bloop muncul; tempat rusak,Set piece besar pertama
+B06,"Lelah, percaya",4,Bisa lepas dari duel?,Mencoba pergi gagal; Maja menolong,Sisipkan tenang antara bentrokan
+B07,"Haru, harapan",2,Bagaimana ditemukan?,Penanda dipulihkan,Momen interaksi tanpa dialog
+B08,Putus asa dan mendesak,4,Apakah sinyal sampai sebelum rakit habis?,Indikator stabil; hasil belum jelas,Persingkat montage ke hari 99
+B09,"Panik, tekad, haru",5,Apakah ia bisa melepaskan ikatan?,Evakuasi berhasil setelah pilihan,"Pertarungan final, jeda pilihan"
+B10,"Lega, pilu",1,Apa yang berubah?,Aku selamat berkat raksasa yang semula ditakuti,Perpisahan dan gambar penutup

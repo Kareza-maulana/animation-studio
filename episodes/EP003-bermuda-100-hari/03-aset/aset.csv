@@ -1,0 +1,6 @@
+id,nama,kondisi,sumber,status,shot
+AKU,Aku,Bersih / hari 1,episodes/EP003-bermuda-100-hari/03-aset/karakter/aku/turnaround-v1.png,konsep,
+MAJA,El Gran Maja,"Konsep V2, luka lama",episodes/EP003-bermuda-100-hari/03-aset/karakter/el-gran-maja/turnaround-v2.png,konsep,
+BLOOP,The Bloop,"Konsep V2, kondisi awal",episodes/EP003-bermuda-100-hari/03-aset/karakter/the-bloop/turnaround-v2.png,konsep,
+MAJA-V1,El Gran Maja,Kandidat V1 historis,episodes/EP003-bermuda-100-hari/03-aset/karakter/el-gran-maja/turnaround-v1-candidate.png,arsip-kandidat,
+BLOOP-V1,The Bloop,Kandidat V1 historis,episodes/EP003-bermuda-100-hari/03-aset/karakter/the-bloop/turnaround-v1-candidate.png,arsip-kandidat,

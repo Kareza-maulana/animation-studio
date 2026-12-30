@@ -1,0 +1,12 @@
+id,waktu_lokasi,tujuan,hambatan,aksi,akibat,pengetahuan_baru,pelaku
+B00,Hari 100; laut; 00:00–00:20,Mencapai bantuan,Laut berguncang dan rakit hendak tenggelam,Meraih tali evakuasi,Cut sebelum hasil,Ada bantuan dan makhluk yang menjaganya,AKU
+B01,Hari 1; pesawat/laut; 00:20–01:35,Selamat dari kecelakaan,Turbulensi; pesawat jatuh,Mengapung dan naik kotak,Sendirian di laut,Kotak mampu mengapung,AKU
+B02,Hari 1–10; rakit; 01:35–03:20,Membangun tempat hidup,"Haus, ombak, persediaan terbatas",Ikat kotak dan buat perlindungan; cari persediaan,Rakit terbentuk tetapi rapuh,"Hitungan hari, tali, sumber bekal",AKU
+B03,Hari 11–23; peti apung; 03:20–04:30,Mengirim tanda darurat,Alat rusak; suara laut besar,Salvage alat dan amati bayangan,"Kotak hilang, ancaman tak terlihat",Suara rendah dan puing berbeda asal,AKU|BLOOP
+B04,Hari 24–30; punggung Maja; 04:30–05:50,Bertahan dari badai,Makhluk raksasa muncul,Menjaga rakit dan lepaskan tali menggesek luka Maja,Disangga Maja; rasa aman sementara,Punggung luas dan luka lama,AKU|MAJA
+B05,Hari 31; laut; 05:50–07:15,Mempertahankan perlindungan,Bloop menyerang Maja,Bertahan di rakit; Maja menghalangi lawan,Sebagian kotak dan persediaan hilang,Bloop mengikuti Maja,AKU|MAJA|BLOOP
+B06,Hari 32–57; laut/rakit; 07:15–08:40,Menemukan cara bertahan dari duel,Bentrok berulang; rakit hampir terbalik,Coba menjauh; kembali pada Maja dan adaptasi,Maja menolong lagi; rakit harus mandiri,Maja bukan ancaman langsung,AKU|MAJA|BLOOP
+B07,Hari 58–80; punggung/rakit; 08:40–10:05,Memulihkan peluang ditemukan,Maja lelah dan terluka,Amankan diri dan pulihkan penanda,"Tanda diuji, cuaca berubah",Maja membutuhkan jeda dan bisa menyelam,AKU|MAJA|BLOOP
+B08,Hari 81–99; laut; 10:05–11:10,Kirim sinyal di luar badai,Rakit menipis dan duel terakhir mendekat,Aktifkan penanda dan siap melepas ikatan,Sinyal stabil; Maja terluka,Ada peluang bantuan yang dipicu Aku,AKU|MAJA|BLOOP
+B09,Hari 100; laut/udara; 11:10–13:15,Mencapai evakuasi,Pertarungan dan Maja mulai menyelam,Putus tali; bertanda; capai alat angkat,Militer mengalihkan konflik dan mengangkat Aku,Rakit mengapung mandiri; Maja selamat dari zona evakuasi,AKU|MAJA|BLOOP
+B10,Hari 100; udara; 13:15–13:50,Pulang dan berpisah,Maja harus ditinggalkan,Lihat Maja dari kejauhan,"Selamat, haru",Seratus hari terbayar; ketakutan berubah,AKU|MAJA

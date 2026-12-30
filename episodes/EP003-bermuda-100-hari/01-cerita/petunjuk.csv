@@ -1,0 +1,10 @@
+id,tanam,makna_awal,bukti,bayar,pemilik_informasi
+P01,B02,Tali adalah cara membuat rumah apung,Tali terakhir harus dilepas saat Maja menyelam,B09,AKU
+P02,B02,Goresan hari sekadar rutinitas,Goresan hari 100 memberi kepastian durasi,B10,AKU
+P03,B03,Alat penanda darurat tampak tidak berguna,Alat dipulihkan dan sinyal memungkinkan pertolongan,B09,AKU
+P04,B03,Suara rendah sekadar gemuruh laut,Suara mendahului munculnya Bloop,B05,AKU
+P05,B04,Punggung raksasa tampak ancaman,Maja berulang kali menyangga rakit dan menghalangi Bloop,B06,AKU
+P06,B04,Luka lama sekadar tekstur tubuh,Maja terluka lebih berat oleh konfrontasi dengan Bloop,B08,AKU
+P07,B05,Bloop tampak memburu penyintas,Bloop mengikuti Maja bahkan saat rakit menjauh,B06,AKU
+P08,B06,Rakit hanya moda cadangan,Rakit mandiri memungkinkan perpisahan dan evakuasi,B09,AKU
+P09,B08,Sinyal tidak diketahui telah diterima,Operasi bantuan datang karena sinyal dan penanda,B09,AKU

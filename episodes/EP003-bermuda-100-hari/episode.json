@@ -1,0 +1,14 @@
+{
+  "id": "EP003-bermuda-100-hari",
+  "judul": "Aku Bertahan Hidup 100 Hari di Segitiga Bermuda",
+  "gaya": "v1",
+  "status": "pengembangan",
+  "fps": 30,
+  "pilot": {},
+  "final": {},
+  "naskah": "02-naskah/narasi-v1.md",
+  "durasi_target_detik": 830,
+  "judul_kerja": "Aku Bertahan Hidup 100 Hari di Segitiga Bermuda",
+  "lingkup_shot": "penuh",
+  "aset_karakter": "03-aset/karakter/Casting-v1.md"
+}
