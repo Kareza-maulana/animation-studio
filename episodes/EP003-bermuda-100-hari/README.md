@@ -12,6 +12,9 @@ Episode fiksi survival adventure, ocean horror dan kaiju action. Target film 13 
 - [Aku — turnaround V1](03-aset/karakter/aku/turnaround-v1.png).
 - [El Gran Maja — turnaround V2](03-aset/karakter/el-gran-maja/turnaround-v2.png), kandidat [V1](03-aset/karakter/el-gran-maja/turnaround-v1-candidate.png).
 - [The Bloop — turnaround V2](03-aset/karakter/the-bloop/turnaround-v2.png), kandidat [V1](03-aset/karakter/the-bloop/turnaround-v1-candidate.png).
+- Varian kondisi Aku: [hari 30](03-aset/karakter/aku/turnaround-hari-30-v1.png), [hari 70](03-aset/karakter/aku/turnaround-hari-70-v1.png), [hari 100](03-aset/karakter/aku/turnaround-hari-100-v1.png); [kartu varian](03-aset/karakter/aku/varian-v1.md).
+- [El Gran Maja — pascapertarungan V1](03-aset/karakter/el-gran-maja/turnaround-pascapertarungan-v1.png); [kartu varian](03-aset/karakter/el-gran-maja/varian-v1.md).
+- [Review kesinambungan varian](03-aset/karakter/Review-varian-v1.md). Varian konsep mengikuti desain dasar, bukan karakter baru.
 
 ## Status dan keputusan
 
