@@ -59,7 +59,11 @@ class Project(unittest.TestCase):
   for e in (s.R/'episodes').glob('EP*/episode.json'):s.check(e.parent)
  def test_skills(self):
   docs=list((s.R/'.agents/skills').glob('*/SKILL.md'))
-  self.assertGreaterEqual(len(docs),9)
+  names={p.parent.name for p in docs}
+  expected={'produksi-film-threejs','arsip-episode','sutradara-naratif','karakter-seri',
+            'ritme-cerita','bangun-plot','naskah-narator','produksi-thumbnail'}
+  self.assertTrue(expected<=names,expected-names)
+  self.assertTrue(names.isdisjoint({'sutradara-visual','arahan-suara','aset-animasi'}))
   for p in docs:
    _,fm,body=p.read_text(encoding='utf-8').split('---',2)
    meta=dict(t.split(': ',1) for t in fm.strip().splitlines())

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Aset Animasi"
-  short_description: "Turunkan kebutuhan shot menjadi daftar aset dan variasi"
-  default_prompt: "Gunakan $aset-animasi untuk menyusun daftar aset dari naskah dan menyiapkan spesifikasi yang dapat dipakai kembali."

@@ -13,9 +13,9 @@ Pilih satu atau beberapa SKILL.md di .agents/skills sesuai pekerjaan. Agen yang 
 | Perhatian, tempo, tensi | ritme-cerita | peta pertanyaan dan pelepasan |
 | VO tertulis dan dialog | naskah-narator | narasi bertag dan versi bersih |
 | Wajah dan tubuh, casting | karakter-seri | lembar desain dan pemeriksaan konsistensi |
-| Lingkungan dan properti | aset-animasi | daftar aset beserta status dan sumber |
-| Pembacaan dan sinkron | arahan-suara | cue, VO, ambience, SFX, mix dan SRT |
-| Kamera, akting dan cahaya | sutradara-visual | shot list dan catatan continuity |
+| Produksi film, storyboard, set, properti dan kamera | produksi-film-threejs | panel, animatic, aset dan daftar shot |
+| Pembacaan dan sinkron | produksi-film-threejs | cue, VO, ambience, SFX, mix dan SRT |
+| Three.js, rig, gerak, warna dan render | produksi-film-threejs | pemutar, proyek, MP4 dan kontrol mutu |
 | Folder, validasi dan master | arsip-episode | episode, inventaris dan status penyerahan |
 | Visual hook, thumbnail, revisi dan varian | produksi-thumbnail | brief, review dan thumbnail 16:9 |
 

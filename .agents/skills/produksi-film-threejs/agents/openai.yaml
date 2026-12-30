@@ -1,0 +1,4 @@
+interface:
+  display_name: "Produksi Film Three.js"
+  short_description: "Sutradarai animasi dari storyboard sampai MP4"
+  default_prompt: "Gunakan $produksi-film-threejs untuk membuat film episode aktif dari narasi dan aset yang tersedia, lalu periksa gambar dan suara hasilnya."

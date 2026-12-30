@@ -1,4 +1,0 @@
-interface:
-  display_name: "Penyutradaraan Visual"
-  short_description: "Terjemahkan beat menjadi shot dan gerak karakter"
-  default_prompt: "Gunakan $sutradara-visual untuk menyusun shot list dari naskah dan menguji fokus penonton sebelum animasi."

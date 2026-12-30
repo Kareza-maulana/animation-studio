@@ -1,4 +1,0 @@
-interface:
-  display_name: "Arahan Suara"
-  short_description: "Siapkan performa satu narator dan lapisan audio"
-  default_prompt: "Gunakan $arahan-suara untuk menyiapkan naskah rekam, cue dialog dan kebutuhan audio untuk lingkup yang kupilih."

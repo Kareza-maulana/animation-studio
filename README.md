@@ -6,6 +6,8 @@ Panduan kerja agen untuk serial animasi cerita berbahasa Indonesia. Mulai dari j
 
 ![Master tokoh Aku, tampak depan, tiga perempat, samping dan belakang](series/v1/karakter/aku/turnaround.png)
 
+> Gunakan $produksi-film-threejs untuk menyutradarai episode dari brief dan VO sampai render. Ikuti aset seri, buat storyboard, animasikan rig dan properti, susun efek suara dan periksa MP4 final.
+
 ## Setelah mengunduh dari GitHub
 
 Buka folder yang berisi README ini. Jalankan sekali dengan Python 3.10 atau lebih baru.
@@ -14,7 +16,7 @@ Buka folder yang berisi README ini. Jalankan sekali dengan Python 3.10 atau lebi
 python tools/studio.py cek EP001-pulau-misterius
 ```
 
-Perintah ini menyatukan pecahan kedua MP4 dan membuka kompresi anim.bin bila berkas utuh belum ada. Setiap hasil diperiksa dengan SHA-256 sebelum ditulis. Tidak ada unduhan tambahan atau encoding ulang. Jika berkas sudah ada, skrip mempertahankannya dan melaporkan perbedaan terhadap inventaris. Pemutar mandiri [Putar.html](episodes/EP001-pulau-misterius/06-produksi/threejs/Putar.html) dapat dibuka langsung secara lokal tanpa langkah tersebut.
+Perintah ini menyatukan pecahan kedua MP4 dan membuka kompresi anim.bin bila berkas utuh belum ada. Setiap hasil diperiksa dengan SHA-256 sebelum ditulis. Pemulihan pilot bekerja secara lokal. Jika berkas sudah ada, skrip mempertahankannya dan melaporkan perbedaan terhadap inventaris. Pemutar mandiri [Putar.html](episodes/EP001-pulau-misterius/06-produksi/threejs/Putar.html) dapat dibuka langsung secara lokal tanpa langkah tersebut.
 
 ## Gunakan dengan agen
 
@@ -27,11 +29,9 @@ Buka akar repositori sebagai proyek agar agen bisa membaca AGENTS.md dan .agents
 | 3 | [Ritme cerita](.agents/skills/ritme-cerita/SKILL.md) | Kapan penonton dapat jawaban dan waktu bernapas? |
 | 4 | [Naskah narator](.agents/skills/naskah-narator/SKILL.md) | Bagian mana perlu dialog atau cukup tatapan? |
 | 5 | [Karakter seri](.agents/skills/karakter-seri/SKILL.md) | Apakah siluet dan ekspresi konsisten? |
-| 6 | [Aset animasi](.agents/skills/aset-animasi/SKILL.md) | Apa yang harus tampak saat petunjuk dibayar? |
-| 7 | [Arahan suara](.agents/skills/arahan-suara/SKILL.md) | Kapan suara lingkungan menggantikan narator? |
-| 8 | [Sutradara visual](.agents/skills/sutradara-visual/SKILL.md) | Apakah fokus kamera membantu membaca aksi? |
-| 9 | [Arsip episode](.agents/skills/arsip-episode/SKILL.md) | Versi mana yang digunakan dan apa yang masih kurang? |
-| 10 | [Produksi thumbnail](.agents/skills/produksi-thumbnail/SKILL.md) | Apakah genre, konflik dan pertanyaan cerita terbaca pada layar kecil? |
+| 6 | [Produksi film Three.js](.agents/skills/produksi-film-threejs/SKILL.md) | Apakah set, akting, kamera dan efek suara menyampaikan perubahan cerita dalam render final? |
+| 7 | [Arsip episode](.agents/skills/arsip-episode/SKILL.md) | Versi mana yang digunakan dan apa yang masih kurang? |
+| 8 | [Produksi thumbnail](.agents/skills/produksi-thumbnail/SKILL.md) | Apakah genre, konflik dan pertanyaan cerita terbaca pada layar kecil? |
 
 ## Contoh permintaan
 
@@ -39,14 +39,14 @@ Buka akar repositori sebagai proyek agar agen bisa membaca AGENTS.md dan .agents
 
 > Gunakan $ritme-cerita untuk menilai EP001 dari peringatan Bima sampai Damar masuk. Tunjukkan kapan Aku mulai ragu, kapan ia punya bukti dan kapan ia bertindak. Jangan mengubah naskah.
 
-> Gunakan $karakter-seri dan $aset-animasi untuk menyiapkan adegan dermaga timur berdasarkan V2. Bedakan desain yang sudah tersedia dari aset yang masih dibutuhkan. Jangan merender video.
+> Gunakan $karakter-seri dan $produksi-film-threejs untuk menyiapkan adegan dermaga timur berdasarkan V2. Bedakan desain yang sudah tersedia dari aset yang masih dibutuhkan. Jangan merender video.
 
 > Gunakan $produksi-thumbnail untuk episode aktif. Baca judul terbaru, naskah dan master seri; buat tiga visual hook berbeda, uji ukuran kecil dan iterasikan kandidat yang dipilih. Simpan kandidat sampai ada persetujuan.
 
 ## Struktur dan versi
 
 - **series/v1** menyimpan pedoman dan lembar acuan lintas episode. ID Aku tetap sama. Kehadiran tamu bergantung pada cerita.
-- **episodes/EP001-pulau-misterius** menyimpan naskah lengkap V2, desain eksplorasi, audio pilot yang dipisah per lapisan, sumber Blender dan Three.js, dua versi pilot 22 detik, serta ruang master. Episode penuh masih dalam pengembangan.
+- **episodes/EP001-pulau-misterius** menyimpan naskah lengkap V2, desain eksplorasi, audio pilot yang dipisah per lapisan, sumber Blender dan Three.js, dua versi pilot 22 detik, serta ruang untuk master lengkap.
 - **10-thumbnail** merupakan folder opsional per episode untuk brief, kandidat dan final yang disetujui. Lihat [thumbnail final EP001](episodes/EP001-pulau-misterius/10-thumbnail/brief-v1.md). Status thumbnail tidak mengubah status pilot/master episode.
 - **templates** menyediakan format kosong. **tools** memeriksa folder, versi acuan, daftar aset, frame shot dan pemisahan pilot dari final.
 
@@ -76,7 +76,7 @@ python tools/studio.py inventaris EP002-kamar-kosong
 python tools/studio.py cek EP002-kamar-kosong
 ```
 
-Saat mengalihkan shot list ke versi penuh, simpan salinan shot pilot dan set lingkup_shot ke penuh. Ikuti [petunjuk master](templates/final.md). Gunakan opsi --final hanya setelah persetujuan nyata. Pemeriksaan final memerlukan FFprobe. Pemeriksaan ini sengaja gagal pada EP001 saat ini.
+Saat mengalihkan shot list ke versi penuh, simpan salinan shot pilot dan set lingkup_shot ke penuh. Ikuti [petunjuk master](templates/final.md). Gunakan opsi --final hanya setelah persetujuan nyata. Pemeriksaan final memerlukan FFprobe. Episode lengkap EP001 masih menunggu persetujuan rilis dan belum memiliki SRT penuh.
 
 ## Sumber dan distribusi
 
