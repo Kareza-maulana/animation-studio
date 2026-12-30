@@ -8,7 +8,7 @@ Panduan kerja agen untuk serial animasi cerita berbahasa Indonesia. Mulai dari j
 
 ## Film lengkap
 
-[Pulau Terpencil · 1080p](episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/README.md) memuat film, sinopsis, storyboard, pemutar Three.js, audio dan hasil pemeriksaan. MP4 akan ditautkan setelah transfer terverifikasi. Pasang Git LFS sebelum clone untuk mengambil audio pemutar. Jalankan `git lfs pull` bila hanya menerima penunjuk.
+[Pulau Terpencil · 1080p](episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/README.md) memuat film, sinopsis, storyboard, pemutar Three.js, audio dan hasil pemeriksaan. Gunakan [panduan menyatukan MP4](episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/README.md#menonton-mp4) untuk memulihkan video asli dari 38 bagian Git LFS. Pasang Git LFS sebelum clone untuk mengambil audio pemutar. Jalankan `git lfs pull` bila hanya menerima penunjuk.
 
 > Gunakan $produksi-film-threejs untuk menyutradarai episode dari brief dan VO sampai render. Ikuti aset seri, buat storyboard, animasikan rig dan properti, susun efek suara dan periksa MP4 final.
 

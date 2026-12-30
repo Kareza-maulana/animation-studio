@@ -13,3 +13,4 @@ episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/film/pulau.js linguis
 episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/film/Narasi.wav filter=lfs diff=lfs merge=lfs -text
 episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/Suara/Campuran.m4a filter=lfs diff=lfs merge=lfs -text
 episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/Suara/Efek-suara.flac filter=lfs diff=lfs merge=lfs -text
+episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/bagian/*.mp4.* filter=lfs diff=lfs merge=lfs -text

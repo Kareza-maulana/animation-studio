@@ -7,7 +7,20 @@ EP001 · versi film 1 · 13 menit 26 detik · 1920 × 1080 · 24 fps · 16:9
 
 ![Damar memutar rekaman tamu sebelumnya](Monitor.jpg)
 
-## Menonton
+## Menonton MP4
+
+[38 bagian video](bagian/) · [Ukuran dan checksum](bagian.json) · [Penyambung](Susun.py)
+
+Film dibagi per 24 MiB agar unggahan yang terputus bisa dilanjutkan. Bagian terakhir lebih kecil. Semuanya disimpan di Git LFS. Dari clone Git, jalankan perintah berikut di akar repo dengan Git LFS dan Python 3.10 atau lebih baru. Pastikan ada ruang tambahan sekitar 950 MB untuk MP4 yang disatukan.
+
+~~~sh
+git lfs pull --include="episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/**"
+python episodes/EP001-pulau-misterius/08-final/pulau-terpencil-v1/Susun.py
+~~~
+
+Hasilnya **Pulau-Terpencil-1080p.mp4** di samping Putar.html. Skrip memeriksa SHA-256 tiap bagian dan hasil utuh, mempertahankan file yang sudah ada dan tidak melakukan encoding ulang. Opsi **--cek** memeriksa paket tanpa menulis video. Jika ZIP dari GitHub hanya memuat penunjuk LFS, gunakan clone dengan Git LFS.
+
+## Menonton versi Three.js
 
 Untuk pemutaran langsung dari proyek, buka [Putar.html](Putar.html) di Chrome atau Edge dari salinan lokal bersama folder `film` dan `Suara`. Audio pemutar dan stem efek disimpan melalui Git LFS. Lakukan clone dengan Git LFS lalu jalankan `git lfs pull` apabila berkas suara hanya berisi penunjuk teks. Gunakan spasi untuk jeda, panah untuk melompat lima detik dan F untuk layar penuh. Opsi Rig karakter menampilkan sendi. Turunkan resolusi pratinjau jika kompilasi shader tersendat. Pilihan suara mengganti narasi saja dan narasi dengan SFX.
 

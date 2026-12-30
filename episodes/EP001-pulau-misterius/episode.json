@@ -33,7 +33,9 @@
     "frame": 19340,
     "detik": 805.833333,
     "bab": 14,
-    "disetujui": false
+    "disetujui": false,
+    "paket": "08-final/pulau-terpencil-v1/bagian.json",
+    "video": "08-final/pulau-terpencil-v1/Pulau-Terpencil-1080p.mp4"
   },
   "thumbnail": {
     "status": "disetujui",

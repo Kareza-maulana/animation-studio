@@ -20,10 +20,9 @@ def sha(p):
 def inventory_sha(p):
  # ZIP dan checkout tanpa LFS mungkin hanya memuat penunjuk. Inventaris
  # merekam OID media yang diharapkan. Pemeriksaan final membutuhkan MP4.
- if p.suffix in ('.mp4','.flac','.wav','.m4a') and p.stat().st_size<256:
+ if (p.suffix in ('.mp4','.flac','.wav','.m4a') or '.mp4.' in p.name) and p.stat().st_size<256:
   pointer=re.fullmatch(rb'version https://git-lfs.github.com/spec/v1\noid sha256:([0-9a-f]{64})\nsize [1-9][0-9]*\n',p.read_bytes())
   if pointer:
-   print('Git LFS belum dimaterialisasi. Hanya OID diperiksa untuk',p.name)
    return pointer[1].decode('ascii')
  return sha(p)
 def index(folder):
@@ -35,7 +34,20 @@ def index(folder):
     if not p.is_symlink() and not ignore(p):yield from entries(p)
    elif p.is_file() and p.name not in {'inventaris.json','.gitkeep','mix-verifikasi.wav','.DS_Store'} and p.suffix not in {'.so','.pyc','.ppm','.blend1'}:
     yield p
- return {p.relative_to(folder).as_posix():inventory_sha(p) for p in sorted(entries(folder))}
+ files={}
+ cfg=read(folder/'episode.json').get('final',{}) if (folder/'episode.json').is_file() else {}
+ assembled=pathin(folder,cfg['video']) if cfg.get('video') and cfg.get('paket') else None
+ # Simpan hash media asli agar inventaris konsisten sebelum dan sesudah git lfs pull.
+ pointers=0
+ for p in sorted(entries(folder)):
+  if p==assembled:
+   require(sha(p)==read(pathin(folder,cfg['paket']))['sha256'],'MP4 hasil pemulihan berbeda')
+   continue
+  h=inventory_sha(p)
+  if p.stat().st_size<256 and h!=sha(p):pointers+=1
+  files[p.relative_to(folder).as_posix()]=h
+ if pointers:print(pointers,'penunjuk Git LFS, hanya OID diperiksa. Jalankan git lfs pull untuk media asli.')
+ return files
 def style(v):
  require(re.fullmatch(r'v[1-9]\d*',v),'Versi harus v1, v2, dst.')
  s=pathin(R/'series',v)
@@ -147,7 +159,18 @@ def check(e,final=False,skip_index=False):
  f=cfg['final']
  if f.get('proyek') and f.get('adegan'):
   for k in ['proyek','pemutar','vo','mix','efek','storyboard','adegan','sinopsis','review']:present(e,f[k])
-  if 'video' in f:present(e,f['video'])
+  if 'paket' in f:
+   path=present(e,f['paket'])
+   spec=read(path)
+   require(sum(part['size'] for part in spec['parts'])==spec['size']>0,'Ukuran paket tidak cocok')
+   for i,part in enumerate(spec['parts'],1):
+    require(part['file']==Path(f['video']).name+'.%03d'%i,'Urutan bagian video salah')
+    data=present(path.parent,'bagian/'+part['file'])
+    if data.stat().st_size<256:
+     require(data.read_bytes()==('version https://git-lfs.github.com/spec/v1\noid sha256:'+part['sha256']+'\nsize '+str(part['size'])+'\n').encode(),'Penunjuk LFS tidak sesuai')
+    else:require(data.stat().st_size==part['size'] and sha(data)==part['sha256'],'Isi bagian video berbeda')
+   if not pathin(e,f['video']).exists():print('Untuk membuat MP4 lengkap, jalankan Susun.py setelah git lfs pull.')
+  elif 'video' in f:present(e,f['video'])
   cursor=0
   for i,row in enumerate(rows(e/f['adegan']),1):
    stop=int(row['stop_eksklusif'])
